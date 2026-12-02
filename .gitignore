@@ -1,0 +1,19 @@
+# Downloaded documents (parse.py fetches them again) and generated outputs
+data/
+parsed/
+meridian.db
+meridian.db.tmp
+fab_chunks.jsonl
+
+# Secrets - never commit API keys
+.env
+*.env
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
